@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Al Haq Fragrances - Modern Clone</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['Playfair Display', 'serif'],
+            },
+            colors: {
+              'brand-light': '#fbf6f1',      // Warm, luxurious off-white
+              'brand-dark': '#211c19',       // Deep, rich coffee-brown
+              'brand-graphite': '#4a423d',   // A mid-tone, earthy brown for secondary dark elements
+              'brand-gold': {
+                DEFAULT: '#b28a4c',       // A sophisticated, antique gold for buttons & CTAs
+                light: '#c8a66f',        // Lighter for hovers
+                dark: '#9e763b',         // Darker for active states
+              },
+              'brand-accent': '#856a4f'      // A muted, elegant taupe for secondary text, borders, etc.
+            },
+          },
+        },
+      }
+    </script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .page-transition {
+        animation: fadeIn 0.5s ease-in-out forwards;
+      }
+      @keyframes cart-bounce {
+        0% { transform: scale(1); }
+        30% { transform: scale(1.2); }
+        60% { transform: scale(0.9); }
+        100% { transform: scale(1); }
+      }
+      .cart-bounce-animation {
+        animation: cart-bounce 0.5s ease-in-out;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
